@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   title: "Daily Grind Athletics — Build Your Strongest Self",
   description: "Elite coaching, next-level equipment, and a community built to push you further.",
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: "/dumbbell.svg",
+    shortcut: "/dumbbell.svg",
   },
 };
 
